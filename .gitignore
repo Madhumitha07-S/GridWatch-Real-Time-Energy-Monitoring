@@ -1,0 +1,40 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Node.js
+node_modules/
+dist/
+
+# Kafka
+kafka-data/
+kafka_2.13-3.9.1/
+kafka_2.13-3.9.1.tgz
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+checkpoints/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Spark streaming checkpoints
+checkpoint/
+*_checkpoint/
+
+# Python cache
+__pycache__/
+frontend/*.save
